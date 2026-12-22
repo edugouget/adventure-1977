@@ -15,5 +15,5 @@ Requisitos: MSX com 64 KB de RAM, drive de disquete e MSX-DOS
 - Quando aparece [MAIS], aperte qualquer tecla.
 - No fim de jogo: C continua, S volta ao MSX-DOS.
 
-Codigo-fonte em C (SDCC) na pasta fonte/msx; para compilar,
+Codigo-fonte em C (SDCC) na pasta msx do repositorio; para compilar,
 rode build.sh (precisa do SDCC 4.2 e do Python 3).
