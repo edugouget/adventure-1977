@@ -1,0 +1,19 @@
+ADVENTURE - WILL CROWTHER, 1977 - VERSAO PARA MSX-DOS
+
+ADVPT.COM  em portugues
+ADVEN.COM  em ingles (original)
+
+Requisitos: MSX com 64 KB de RAM, drive de disquete e MSX-DOS
+(1 ou 2) ou Nextor. No prompt do DOS, digite ADVPT e Enter.
+
+- MSX1: 40 colunas. MSX2, MSX2+ e turbo R: 80 colunas.
+- Digite as palavras sem acento: LAMPADA, PREDIO, PASSARO.
+  Teclas acentuadas sao ignoradas.
+- SALVAR grava a partida em ADVENT.SAV no disquete atual.
+  SALVAR JOGO1 grava em JOGO1.SAV; SALVAR B:JOGO1 grava no drive B.
+  RESTAURAR (ou RESTAURAR JOGO1) retoma a partida.
+- Quando aparece [MAIS], aperte qualquer tecla.
+- No fim de jogo: C continua, S volta ao MSX-DOS.
+
+Codigo-fonte em C (SDCC) na pasta fonte/msx; para compilar,
+rode build.sh (precisa do SDCC 4.2 e do Python 3).
